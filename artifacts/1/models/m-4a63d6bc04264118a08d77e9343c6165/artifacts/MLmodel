@@ -1,0 +1,23 @@
+artifact_path: /home/subhash_linux/fraud-detection-mlops/artifacts/1/models/m-4a63d6bc04264118a08d77e9343c6165/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-4a63d6bc04264118a08d77e9343c6165
+model_size_bytes: 1063914
+model_uuid: m-4a63d6bc04264118a08d77e9343c6165
+prompts: null
+run_id: d4563070b13b4d6c814d44cc93a6b24c
+utc_time_created: '2026-03-22 14:30:46.757338'
